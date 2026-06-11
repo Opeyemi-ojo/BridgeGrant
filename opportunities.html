@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse 1,200+ verified grants, scholarships, sponsorships, and aid programs on BridgeGrant. Filter by category, location, and deadline." />
+  <title>Opportunities — BridgeGrant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Bridge<em>Grant</em></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html"           class="nav-link">Home</a>
+        <a href="about.html"           class="nav-link">About Us</a>
+        <a href="opportunities.html"   class="nav-link active">Opportunities</a>
+        <a href="community.html"       class="nav-link">Community</a>
+        <a href="faqs.html"            class="nav-link">FAQs</a>
+        <a href="contact.html"         class="nav-link">Contact Us</a>
+        <a href="opportunities.html"   class="nav-cta">Explore Now →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="page-hero opportunities-hero">
+      <div class="page-hero-content">
+        <span class="section-tag">Opportunities</span>
+        <h1>Find Funding That Fits Your Vision</h1>
+        <p>1,200+ verified grants, scholarships, sponsorships, and aid programs — updated weekly.</p>
+      </div>
+    </div>
+
+    <!-- Category Quick Tabs -->
+    <div class="opp-category-tabs">
+      <div class="opp-tabs-inner">
+        <button class="opp-tab active" data-cat="">All Opportunities</button>
+        <button class="opp-tab" data-cat="Grant">🏦 Grants</button>
+        <button class="opp-tab" data-cat="Scholarship">🎓 Scholarships</button>
+        <button class="opp-tab" data-cat="Sponsorship">🤝 Sponsorships</button>
+        <button class="opp-tab" data-cat="Foreign Aid">🌍 Foreign Aid</button>
+        <button class="opp-tab" data-cat="Training">📚 Training</button>
+      </div>
+    </div>
+
+    <div class="content-wrapper">
+
+      <!-- Filters -->
+      <div class="filters-bar">
+        <div class="search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search opportunities, keywords, organizations..." />
+        </div>
+        <div class="filter-controls">
+          <select id="filterCategory">
+            <option value="">All Categories</option>
+            <option value="Grant">Grants</option>
+            <option value="Scholarship">Scholarships</option>
+            <option value="Sponsorship">Sponsorships</option>
+            <option value="Foreign Aid">Foreign Aid</option>
+            <option value="Training">Training & Jobs</option>
+          </select>
+          <select id="filterLocation">
+            <option value="">All Locations</option>
+            <option value="Global">Global</option>
+            <option value="Africa">Africa</option>
+            <option value="Asia">Asia</option>
+            <option value="Europe">Europe</option>
+            <option value="Americas">Americas</option>
+          </select>
+          <select id="filterDeadline">
+            <option value="">Any Deadline</option>
+            <option value="30">Next 30 Days</option>
+            <option value="60">Next 60 Days</option>
+            <option value="90">Next 90 Days</option>
+          </select>
+          <button class="btn-filter-reset" id="resetFilters">Clear Filters</button>
+        </div>
+      </div>
+
+      <!-- Results Info -->
+      <div class="results-info">
+        <span id="resultsCount">Showing all opportunities</span>
+      </div>
+
+      <!-- Opportunities Grid -->
+      <div class="cards-grid full-grid" id="opportunitiesGrid">
+        <!-- Injected by JS -->
+      </div>
+
+      <!-- Submit Tip -->
+      <div class="submit-tip-banner fade-in-up">
+        <div class="stb-left">
+          <span class="stb-icon">💡</span>
+          <div>
+            <strong>Know an opportunity we haven't listed?</strong>
+            <p>Submit it to our team and help your community access more funding options.</p>
+          </div>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Submit an Opportunity →</a>
+      </div>
+
+    </div>
+
+    <!-- How to Apply Section -->
+    <section class="section" style="background: var(--lighter);">
+      <div class="section-header fade-in-up">
+        <span class="section-tag">Application Tips</span>
+        <h2>How to Apply Successfully</h2>
+        <p>Maximize your chances with these proven strategies from our community mentors.</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip-card fade-in-up">
+          <div class="tip-tag">✅ Eligibility First</div>
+          <h3>Always check eligibility before you apply</h3>
+          <p>Read every criterion carefully. Applying when you don't meet the core requirements wastes your time and the funder's. Save only the opportunities you genuinely qualify for.</p>
+          <a href="faqs.html" class="tip-link">Read our eligibility guide →</a>
+        </div>
+        <div class="tip-card fade-in-up">
+          <div class="tip-tag">📅 Track Deadlines</div>
+          <h3>Give yourself 3–4 weeks before the deadline</h3>
+          <p>Strong applications take time. Start early, gather your documents, get a mentor to review your draft, and submit at least 48 hours before the deadline closes.</p>
+          <a href="community.html" class="tip-link">Connect with a mentor →</a>
+        </div>
+        <div class="tip-card fade-in-up">
+          <div class="tip-tag">🎯 Tailor Your Story</div>
+          <h3>Customize every application to the funder's priorities</h3>
+          <p>Generic applications rarely succeed. Research the funder's goals and language, then mirror that language back in your proposal while telling your authentic story.</p>
+          <a href="community.html" class="tip-link">Join our writing workshops →</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-icon">◈</span>
+          <span class="logo-text">Bridge<em>Grant</em></span>
+        </a>
+        <p>Connecting communities to opportunities that transform lives. Verified listings, global reach, zero cost.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="opportunities.html">Opportunities</a></li>
+          <li><a href="community.html">Community</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Opportunities</h4>
+        <ul>
+          <li><a href="opportunities.html">Grants</a></li>
+          <li><a href="opportunities.html">Scholarships</a></li>
+          <li><a href="opportunities.html">Sponsorships</a></li>
+          <li><a href="opportunities.html">Foreign Aid</a></li>
+          <li><a href="opportunities.html">Training Programs</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay Updated</h4>
+        <p>Get the latest opportunities and community news delivered to your inbox every week.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="your@email.com" id="footerEmail" />
+          <button class="btn-newsletter" id="footerSubscribe">Subscribe</button>
+        </div>
+        <div id="newsletterSuccess" class="newsletter-success hidden">🎉 You're subscribed!</div>
+        <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BridgeGrant. All rights reserved.</span>
+      <span>Built with ♥ for communities worldwide</span>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
